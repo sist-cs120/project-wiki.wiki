@@ -1,4 +1,4 @@
-# Welcome to the AudioNet wiki!
+# Welcome to the ATNet wiki!
 
 ## Setup your development environment
 ### Windows
