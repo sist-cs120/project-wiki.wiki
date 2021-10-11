@@ -13,4 +13,7 @@
 ## Usage of JUCE
 > [Write a Sine Wave Player with JUCE](https://github.com/SIST1C407/ATNet/tree/main/doc/02_write_a_player)
 
+## Other Helpful Information
+> [Some Useful APPs](https://github.com/SIST1C407/ATNet/tree/main/doc/03_useful_apps)
+
 ## Q&A
