@@ -3,6 +3,7 @@
 ## Setup your development environment
 ### Windows
 > [The Easiest Way for C++ Audio Programming on Windows with ASIO Driver](https://github.com/SIST1C407/ATNet/blob/main/doc/01_win_asio_juce) (Windows+VS+JUCE+ASIO Driver)
+> [Write a Sine Wave Player with JAVA and JAsio](https://github.com/SIST1C407/ATNet/blob/main/doc/04_java_sound_player) (Windows+VS Code+ASIO Driver+JAsio)
 
 ### MacOS (TODO)
 
