@@ -10,9 +10,14 @@
 **JAVA:**
 > [Write a Sine Wave Player with JAVA and JAsio](https://github.com/SIST1C407/ATNet/blob/main/doc/04_java_sound_player) (Windows+VS Code+ASIO Driver+JAsio)
 
-### MacOS (TODO)
+**Rust:**
+> [Rust ASIO Guide (Author: Linshu Yang, Lei Huang)](https://acm.shanghaitech.edu.cn/rust-asio/00_introduction.html) 
 
-### Linux (TODO)
+> [GitHub Repository of Rust ASIO Guide (Author: Linshu Yang, Lei Huang)](https://github.com/mousany/rust-asio)
+
+### Cross Platform (Windows/MacOS/Linux)
+**Rust or Go:**
+> [JACK Starter (Author: Xuanjun Wen, Shizhen Zhang)](https://github.com/wenxuanjun/jack-starter) 
 
 ---
 
