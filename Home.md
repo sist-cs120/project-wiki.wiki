@@ -17,7 +17,7 @@
 
 ### Cross Platform (Windows/MacOS/Linux)
 **Rust or Go:**
-> [JACK Starter (Author: Xuanjun Wen, Shizhen Zhang)](https://github.com/wenxuanjun/jack-starter) 
+> [JACK Starter (Author: Xuanjun Wen, Shizhen Zhang)](https://github.com/blurryrect/jack-starter) 
 
 ---
 
